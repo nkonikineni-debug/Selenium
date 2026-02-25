@@ -1,0 +1,19 @@
+
+<suite name="AutomationSuite" verbose="1" parallel="true">
+<parameter name="baseurl" value="https://testautomationpractice.blogspot.com/"/>
+<parameter name="browser" value="chrome"/>
+    <!-- Define a test group -->
+    <test name="FunctionalTests">
+			
+       		 <classes>
+            <!-- Add your test classes here -->
+             <class name="Tests.BaseTest"/>
+                        <class name="Tests.Test1"/>
+            
+           
+        </classes>
+    </test>
+
+  
+
+</suite>

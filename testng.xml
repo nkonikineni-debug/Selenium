@@ -1,0 +1,14 @@
+
+<suite name="AutomationSuite" verbose="1" parallel="false">
+
+    <!-- Define a test group -->
+    <test name="FunctionalTests">
+		<classes>
+            <!-- Add your test classes here -->
+                   <class name="Tests.Test1"/>
+            
+           
+        </classes>
+    </test> 
+
+</suite>
